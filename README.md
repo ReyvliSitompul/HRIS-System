@@ -1,4 +1,4 @@
-# Nexus HQ — HRIS Platform
+# IntelliStaff — HRIS Platform
 
 A professional corporate Human Resource Information System (HRIS) built with React.js, featuring AI-powered capabilities via the Anthropic Claude API.
 
